@@ -1,0 +1,70 @@
+                 #contenedor{
+                    width: 90%;
+                    margin: auto;
+                    background-color: #7d7d7d;
+                }
+                #encabezado{
+                    text-align: center;
+                    background-color: #EFD80E;
+                    align-self: center;
+                }
+                #menu
+                {
+                    background-color: #525255;
+                    text-align: center;                
+                }
+                #derecha
+                {
+                    float:right;
+                    background-color: #B4B3A8;
+                    width: 80%;
+                }
+                #izquierda
+                {
+                    background-color: #545252;
+                    float:left;
+                    width: 20%;
+                    text-align: center;
+                }
+                 #piepagina{
+                    clear:both;
+                    background-color: #8f0884;
+                    text-align: center;
+                 }
+                 a
+                 {
+                  color:#d1cbb6;
+                  margin: 30px;
+                  font-size: 15px;
+                 }
+                 h5,h6
+                 {
+                    color:white;
+                 }
+                 h1,p{
+                    color: aliceblue;
+                    margin: 20px;
+                 }
+                 h2
+                 {
+                   top:30px;
+                   left: 60px;
+                   position: absolute;
+                   color:rgb(77, 76, 76);
+                   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                 }
+                 .rec
+                 { width: 300px;       
+                   height: 220px;      
+                   border-radius: 10px;    
+                   top:150px;
+                   left: 370px;
+                   position: absolute; 
+                   background: linear-gradient(
+                         rgba(240, 236, 236, 0.7),
+                         rgba(0, 0, 0, 0.1));
+                   }
+
+                
+                
+                 
